@@ -24,3 +24,9 @@ AI Capstone
 - Suggest best practices.
 - Explain code before major refactors.
 - Prefer simple and maintainable solutions.
+
+## Git Workflow
+
+- Use Conventional Commits.
+- Commit small, meaningful changes.
+- Push changes regularly.
